@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda - Sobre Nosotros</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <!-- Barra de navegación -->
+    <nav class="bg-white shadow-sm border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="home.html" class="text-xl font-bold text-gray-800">
+                Mi <span class="text-primary-600">Tienda</span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-6">
+                <a href="home.html" class="text-sm font-medium text-gray-600 hover:text-primary-600">Inicio</a>
+                <a href="products.html" class="text-sm font-medium text-gray-600 hover:text-primary-600">Productos</a>
+                <a href="about.html" class="text-sm font-medium text-primary-600">Sobre Nosotros</a>
+                <a href="login.html" class="text-sm font-medium text-gray-600 hover:text-primary-600">Cerrar Sesión</a>
+            </div>
+
+            <button id="menuBtn" class="md:hidden flex flex-col gap-1.5">
+                <span class="w-6 h-0.5 bg-gray-600"></span>
+                <span class="w-6 h-0.5 bg-gray-600"></span>
+                <span class="w-6 h-0.5 bg-gray-600"></span>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden border-t border-gray-100 px-4 py-4">
+            <div class="flex flex-col gap-4">
+                <a href="home.html" class="text-sm font-medium text-gray-600">Inicio</a>
+                <a href="products.html" class="text-sm font-medium text-gray-600">Productos</a>
+                <a href="about.html" class="text-sm font-medium text-primary-600">Sobre Nosotros</a>
+                <a href="login.html" class="text-sm font-medium text-gray-600">Cerrar Sesión</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="py-16 px-4">
+        <div class="max-w-4xl mx-auto">
+            <!-- Título -->
+            <h1 class="text-4xl font-bold text-center text-gray-900 mb-12">
+                Sobre Nosotros
+            </h1>
+
+            <!-- Historia -->
+            <section class="bg-white rounded-lg shadow-sm border border-gray-100 p-8 mb-8">
+                <h2 class="text-2xl font-semibold text-gray-900 mb-4">Nuestra Historia</h2>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                    Mi Tienda nació en 2020 con una misión simple: ofrecer productos de calidad 
+                    a precios accesibles para todos. Lo que comenzó como un pequeño emprendimiento 
+                    familiar se ha convertido en una tienda online de confianza.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Hoy, miles de clientes confían en nosotros para sus compras diarias. 
+                    Seguimos comprometidos con la calidad, el servicio y la innovación.
+                </p>
+            </section>
+
+            <!-- Valores -->
+            <section class="bg-white rounded-lg shadow-sm border border-gray-100 p-8 mb-8">
+                <h2 class="text-2xl font-semibold text-gray-900 mb-6">Nuestros Valores</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center">
+                            <span class="text-2xl">🎯</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-900 mb-1">Calidad</h3>
+                            <p class="text-sm text-gray-600">
+                                Seleccionamos cuidadosamente cada producto que ofrecemos.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center">
+                            <span class="text-2xl">🤝</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-900 mb-1">Confianza</h3>
+                            <p class="text-sm text-gray-600">
+                                Transparencia en cada transacción y comunicación honesta.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center">
+                            <span class="text-2xl">💡</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-900 mb-1">Innovación</h3>
+                            <p class="text-sm text-gray-600">
+                                Siempre buscamos mejorar la experiencia de compra.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center">
+                            <span class="text-2xl">❤️</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-900 mb-1">Compromiso</h3>
+                            <p class="text-sm text-gray-600">
+                                Dedicados a la satisfacción de cada cliente.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Equipo -->
+            <section class="bg-white rounded-lg shadow-sm border border-gray-100 p-8">
+                <h2 class="text-2xl font-semibold text-gray-900 mb-6">Nuestro Equipo</h2>
+                <div class="grid sm:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="w-24 h-24 bg-primary-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-4xl">👨‍💼</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900">Carlos Mendoza</h3>
+                        <p class="text-sm text-gray-500">Director General</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-24 h-24 bg-primary-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-4xl">👩‍💻</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900">Ana García</h3>
+                        <p class="text-sm text-gray-500">Directora de Tecnología</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-24 h-24 bg-primary-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-4xl">👨‍🎨</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900">Luis Torres</h3>
+                        <p class="text-sm text-gray-500">Director Creativo</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4 mt-16">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-gray-400 text-sm">
+                © 2024 Mi Tienda. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script para el menú móvil -->
+    <script>
+        // Lógica simple para el menú hamburguesa
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

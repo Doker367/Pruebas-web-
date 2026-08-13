@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <!-- Contenedor del login -->
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+        <!-- Logo/título -->
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-gray-800">Mi Tienda</h1>
+            <p class="text-gray-500 mt-2">Inicia sesión para continuar</p>
+        </div>
+
+        <!-- Formulario de login -->
+        <form id="loginForm" class="space-y-6">
+            <!-- Campo de email -->
+            <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">
+                    Correo electrónico
+                </label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email"
+                    placeholder="tu@email.com"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-colors"
+                    required
+                >
+            </div>
+
+            <!-- Campo de contraseña -->
+            <div>
+                <label for="password" class="block text-sm font-medium text-gray-700 mb-2">
+                    Contraseña
+                </label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    name="password"
+                    placeholder="Tu contraseña"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-colors"
+                    required
+                >
+            </div>
+
+            <!-- Mensaje de error (oculto por defecto) -->
+            <div id="errorMessage" class="hidden bg-red-50 text-red-600 p-3 rounded-lg text-sm">
+            </div>
+
+            <!-- Botón de submit -->
+            <button 
+                type="submit"
+                class="w-full bg-primary-600 text-white py-3 px-4 rounded-lg hover:bg-primary-700 transition-colors font-medium"
+            >
+                Iniciar Sesión
+            </button>
+        </form>
+
+        <!-- Enlace de registro -->
+        <p class="mt-6 text-center text-sm text-gray-500">
+            ¿No tienes cuenta? 
+            <a href="#" class="text-primary-600 hover:text-primary-700 font-medium">
+                Regístrate aquí
+            </a>
+        </p>
+    </div>
+
+    <!-- Script del login -->
+    <script src="js/login.js"></script>
+</body>
+</html>

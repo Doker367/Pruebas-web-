@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * ARCHIVO CSS PRINCIPAL
+ *
+ * Tailwind CSS funciona con directivas:
+ *
+ * @tailwind base    → Estilos base (reset CSS, estilos de elementos)
+ * @tailwind components → Clases reutilizables de componentes
+ * @tailwind utilities  → Clases de utilidad (flex, p-4, text-xl, etc.)
+ *
+ * Con solo importar estas directivas, Tailwind genera automáticamente
+ * todas las clases que necesitamos en nuestro proyecto.
+ */
+
+/* Estilos globales de la aplicación */
+body {
+  @apply font-sans text-gray-800 antialiased;
+}
+
+/* Suaviza el scroll al hacer clic en anclas internas */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda - Productos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <!-- Barra de navegación -->
+    <nav class="bg-white shadow-sm border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="home.html" class="text-xl font-bold text-gray-800">
+                Mi <span class="text-primary-600">Tienda</span>
+            </a>
+            
+            <div class="hidden md:flex items-center gap-6">
+                <a href="home.html" class="text-sm font-medium text-gray-600 hover:text-primary-600">Inicio</a>
+                <a href="products.html" class="text-sm font-medium text-primary-600">Productos</a>
+                <a href="about.html" class="text-sm font-medium text-gray-600 hover:text-primary-600">Sobre Nosotros</a>
+                <a href="login.html" class="text-sm font-medium text-gray-600 hover:text-primary-600">Cerrar Sesión</a>
+            </div>
+
+            <button id="menuBtn" class="md:hidden flex flex-col gap-1.5">
+                <span class="w-6 h-0.5 bg-gray-600"></span>
+                <span class="w-6 h-0.5 bg-gray-600"></span>
+                <span class="w-6 h-0.5 bg-gray-600"></span>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden border-t border-gray-100 px-4 py-4">
+            <div class="flex flex-col gap-4">
+                <a href="home.html" class="text-sm font-medium text-gray-600">Inicio</a>
+                <a href="products.html" class="text-sm font-medium text-primary-600">Productos</a>
+                <a href="about.html" class="text-sm font-medium text-gray-600">Sobre Nosotros</a>
+                <a href="login.html" class="text-sm font-medium text-gray-600">Cerrar Sesión</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <!-- Título y filtros -->
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-8">
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">Nuestros Productos</h1>
+                    <p class="text-gray-500 mt-2">Encuentra lo que necesitas</p>
+                </div>
+
+                <!-- Filtro por categoría -->
+                <div class="mt-4 md:mt-0">
+                    <select id="categoryFilter" 
+                            class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none">
+                        <option value="all">Todas las categorías</option>
+                        <option value="electronica">Electrónica</option>
+                        <option value="ropa">Ropa</option>
+                        <option value="hogar">Hogar</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Grid de productos -->
+            <div id="productsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Los productos se cargarán dinámicamente con JavaScript -->
+            </div>
+
+            <!-- Mensaje cuando no hay productos -->
+            <div id="noProducts" class="hidden text-center py-12">
+                <p class="text-gray-500 text-lg">No se encontraron productos en esta categoría.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4 mt-16">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-gray-400 text-sm">
+                © 2024 Mi Tienda. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script de productos -->
+    <script src="js/products.js"></script>
+</body>
+</html>
